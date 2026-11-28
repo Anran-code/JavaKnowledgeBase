@@ -406,3 +406,76 @@ outline: [2, 2]
 ### Test.java · poly-cast
 
 <SourceCode id="poly-cast" />
+
+## 第九章：String 与 ArrayList
+
+[进入本章](/string-arraylist/)
+
+### StringDemo1.java · str-create
+
+<SourceCode id="str-create" />
+
+### StringDemo1.java · str-pool
+
+<SourceCode id="str-pool" />
+
+### StringDemo1.java · str-equals
+
+<SourceCode id="str-equals" />
+
+### StringDemo1.java · str-mask
+
+<SourceCode id="str-mask" />
+
+### ArrayListDemo.java · list-basics
+
+<SourceCode id="list-basics" />
+
+### ArrayListDemo.java · list-mutate
+
+<SourceCode id="list-mutate" />
+
+
+## 第十章：GUI 编程
+
+[进入本章](/gui/)
+
+### JFrameDemo1.java · gui-frame
+
+<SourceCode id="gui-frame" />
+
+### FlowLayoutExample.java · gui-flow
+
+<SourceCode id="gui-flow" />
+
+### BorderLayoutExample.java · gui-border
+
+<SourceCode id="gui-border" />
+
+### GridLayoutExample.java · gui-grid
+
+<SourceCode id="gui-grid" />
+
+### BoxLayoutExample.java · gui-box
+
+<SourceCode id="gui-box" />
+
+### Test.java · gui-action
+
+<SourceCode id="gui-action" />
+
+### Test.java · gui-keys
+
+<SourceCode id="gui-keys" />
+
+### Test2.java · gui-listener-class
+
+<SourceCode id="gui-listener-class" />
+
+### LoginFrame.java · gui-self
+
+<SourceCode id="gui-self" />
+
+### Test3.java · gui-self-main
+
+<SourceCode id="gui-self-main" />

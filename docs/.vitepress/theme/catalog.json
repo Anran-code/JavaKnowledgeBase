@@ -134,8 +134,8 @@
         "modules": [
           "11-string-and-arraylist"
         ],
-        "link": "/chapters/string-arraylist",
-        "ready": false
+        "link": "/string-arraylist/",
+        "ready": true
       },
       {
         "slug": "gui",
@@ -145,8 +145,8 @@
         "modules": [
           "12-GUI"
         ],
-        "link": "/chapters/gui",
-        "ready": false
+        "link": "/gui/",
+        "ready": true
       }
     ]
   },

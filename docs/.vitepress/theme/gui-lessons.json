@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "frame-panel",
+    "title": "JFrame、JPanel 与 JButton",
+    "description": "窗口、容器和组件的基本层级"
+  },
+  {
+    "slug": "layouts",
+    "title": "四种布局管理器",
+    "description": "Flow、Border、Grid、Box 的使用场景"
+  },
+  {
+    "slug": "panel-composition",
+    "title": "什么时候使用 JPanel",
+    "description": "分组、组合布局与整体居中"
+  },
+  {
+    "slug": "events",
+    "title": "按钮事件与回调",
+    "description": "点击后才调用 actionPerformed"
+  },
+  {
+    "slug": "keyboard",
+    "title": "键盘焦点与按键绑定",
+    "description": "KeyListener 的焦点限制和 rootPane 绑定"
+  },
+  {
+    "slug": "listener-patterns",
+    "title": "监听器的几种写法",
+    "description": "实现类、匿名类、Lambda 与 this"
+  },
+  {
+    "slug": "form-fields",
+    "title": "JLabel 与输入框",
+    "description": "显示提示、读取文本与密码"
+  },
+  {
+    "slug": "summary",
+    "title": "GUI 练习回顾",
+    "description": "从布局到事件的一条实现路线"
+  }
+]

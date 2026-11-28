@@ -5,8 +5,8 @@ prev:
   text: 方法分派与安全转型
   link: /polymorphism/dispatch
 next:
-  text: 返回面向对象分部
-  link: /parts/oop
+  text: 下一章：String 与 ArrayList
+  link: /string-arraylist/
 ---
 <ReadingTools chapter="多态" chapterLink="/polymorphism/" />
 
@@ -28,7 +28,7 @@ next:
 
 记住两层问题：**左边类型决定能写哪些调用；右边对象决定重写的实例方法怎样执行。** 对已有共同能力，先考虑父类或接口方法；只有确实需要具体类型独有能力时才安全向下转型。
 
-[返回面向对象分部](/parts/oop)可以按章节重新回看继承、接口、内部类和 Lambda。
+[返回面向对象分部](/parts/oop)可以按章节重新回看继承、接口、内部类和 Lambda；[下一章：String 与 ArrayList](/string-arraylist/)进入常用类。
 
 ---
 依据：`notes/多态.md` 与对应 Java 源码。[下载原笔记](/notes/polymorphism.md){download} · [返回本章目录](/polymorphism/)

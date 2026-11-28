@@ -1,3 +1,5 @@
+import StringContents from './components/StringContents.vue'
+import GuiContents from './components/GuiContents.vue'
 import InnerContents from './components/InnerContents.vue'
 import FunctionalContents from './components/FunctionalContents.vue'
 import PolymorphismContents from './components/PolymorphismContents.vue'
@@ -12,4 +14,4 @@ import ChapterHome from './components/ChapterHome.vue'
 import SourceCode from './components/SourceCode.vue'
 import ReadingTools from './components/ReadingTools.vue'
 import './style.css'
-export default {extends:DefaultTheme,enhanceApp({app}){app.component('InnerContents',InnerContents);app.component('FunctionalContents',FunctionalContents);app.component('PolymorphismContents',PolymorphismContents);app.component('InterfaceContents',InterfaceContents);app.component('PracticeContents',PracticeContents);app.component('AdvancedContents',AdvancedContents);app.component('OopContents',OopContents);app.component('FlowContents',FlowContents);app.component('CatalogPage',CatalogPage);app.component('ChapterHome',ChapterHome);app.component('SourceCode',SourceCode);app.component('ReadingTools',ReadingTools)}}
+export default {extends:DefaultTheme,enhanceApp({app}){app.component('StringContents',StringContents);app.component('GuiContents',GuiContents);app.component('InnerContents',InnerContents);app.component('FunctionalContents',FunctionalContents);app.component('PolymorphismContents',PolymorphismContents);app.component('InterfaceContents',InterfaceContents);app.component('PracticeContents',PracticeContents);app.component('AdvancedContents',AdvancedContents);app.component('OopContents',OopContents);app.component('FlowContents',FlowContents);app.component('CatalogPage',CatalogPage);app.component('ChapterHome',ChapterHome);app.component('SourceCode',SourceCode);app.component('ReadingTools',ReadingTools)}}

@@ -1,3 +1,5 @@
+import stringLessons from './theme/string-arraylist-lessons.json'
+import guiLessons from './theme/gui-lessons.json'
 import innerLessons from './theme/inner-classes-lessons.json'
 import functionalLessons from './theme/functional-lessons.json'
 import polymorphismLessons from './theme/polymorphism-lessons.json'
@@ -23,6 +25,8 @@ export default defineConfig({
   logo:'/book.svg',siteTitle:'安染的 Java 手册',
   nav:[{text:'总目录',link:'/',activeMatch:'^/$'},{text:'源码索引',link:'/sources'},{text:'整理说明',link:'/about'}],
   sidebar:{
+   '/string-arraylist/':[{text:'返回总目录',link:'/'},{text:'常用类与 GUI 分部',link:'/parts/desktop'},{text:'第九章 · String 与 ArrayList',items:[{text:'本章导读',link:'/string-arraylist/'},...stringLessons.map(l=>({text:l.title,link:'/string-arraylist/'+l.slug}))]}],
+   '/gui/':[{text:'返回总目录',link:'/'},{text:'常用类与 GUI 分部',link:'/parts/desktop'},{text:'第十章 · GUI 编程',items:[{text:'本章导读',link:'/gui/'},...guiLessons.map(l=>({text:l.title,link:'/gui/'+l.slug}))]}],
    '/inner-classes/':[{text:'返回总目录',link:'/' },{text:'面向对象分部',link:'/parts/oop'},{text:'第七章 · 内部类',items:[{text:'本章导读',link:'/inner-classes/'},...innerLessons.map(l=>({text:l.title,link:'/inner-classes/'+l.slug}))]}],
    '/functional/':[{text:'返回总目录',link:'/' },{text:'面向对象分部',link:'/parts/oop'},{text:'第八章 · 函数式编程',items:[{text:'本章导读',link:'/functional/'},...functionalLessons.map(l=>({text:l.title,link:'/functional/'+l.slug}))]}],
    '/polymorphism/':[{text:'返回总目录',link:'/' },{text:'面向对象分部',link:'/parts/oop'},{text:'专题 · 多态',items:[{text:'本章导读',link:'/polymorphism/'},...polymorphismLessons.map(l=>({text:l.title,link:'/polymorphism/'+l.slug}))]}],

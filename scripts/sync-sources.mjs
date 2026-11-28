@@ -105,7 +105,23 @@ const entries = [
   ["fn-stu", "10-lambda/src/com/ranan/method1reference/Stu.java", 60, 63],
   ["fn-instance", "10-lambda/src/com/ranan/method1reference/Demo2.java", 6, 22],
   ["fn-constructor", "10-lambda/src/com/ranan/method1reference/Demo3.java", 3, 50],
-  ["poly-cast", "06-advanced-oop/src/com/ranan/polomorphsm2/Test.java", 3, 22]
+  ["poly-cast", "06-advanced-oop/src/com/ranan/polomorphsm2/Test.java", 3, 22],
+  ["str-create", "11-string-and-arraylist/src/com/ranan/stringdemo/StringDemo1.java", 5, 25],
+  ["str-pool", "11-string-and-arraylist/src/com/ranan/stringdemo/StringDemo1.java", 27, 37],
+  ["str-equals", "11-string-and-arraylist/src/com/ranan/stringdemo/StringDemo1.java", 39, 50],
+  ["str-mask", "11-string-and-arraylist/src/com/ranan/stringdemo/StringDemo1.java", 52, 56],
+  ["list-basics", "11-string-and-arraylist/src/com/ranan/arraylistdemo/ArrayListDemo.java", 5, 20],
+  ["list-mutate", "11-string-and-arraylist/src/com/ranan/arraylistdemo/ArrayListDemo.java", 21, 29],
+  ["gui-frame", "12-GUI/src/com/ranan/gui/JFrameDemo1.java", 5, 22],
+  ["gui-flow", "12-GUI/src/com/ranan/gui/FlowLayoutExample.java", 6, 22],
+  ["gui-border", "12-GUI/src/com/ranan/gui/BorderLayoutExample.java", 6, 22],
+  ["gui-grid", "12-GUI/src/com/ranan/gui/GridLayoutExample.java", 6, 23],
+  ["gui-box", "12-GUI/src/com/ranan/gui/BoxLayoutExample.java", 6, 26],
+  ["gui-action", "12-GUI/src/com/ranan/event/Test.java", 8, 30],
+  ["gui-keys", "12-GUI/src/com/ranan/event/Test.java", 32, 51],
+  ["gui-listener-class", "12-GUI/src/com/ranan/event/Test2.java", 7, 45],
+  ["gui-self", "12-GUI/src/com/ranan/event/LoginFrame.java", 8, 40],
+  ["gui-self-main", "12-GUI/src/com/ranan/event/Test3.java", 3, 10]
 ]
 const generated = path.join(root, 'docs/.vitepress/theme/generated')
 const downloads = path.join(root, 'docs/public/sources')
@@ -131,10 +147,12 @@ await fs.writeFile(path.join(root,'docs/public/notes/oop-practice.md'),await fs.
 await fs.writeFile(path.join(root,'docs/public/notes/inner-classes.md'),await fs.readFile(path.join(sourceRoot,'notes/07内部类.md'),'utf8'))
 await fs.writeFile(path.join(root,'docs/public/notes/functional.md'),await fs.readFile(path.join(sourceRoot,'notes/08函数式编程.md'),'utf8'))
 await fs.writeFile(path.join(root,'docs/public/notes/polymorphism.md'),await fs.readFile(path.join(sourceRoot,'notes/多态.md'),'utf8'))
+await fs.writeFile(path.join(root,'docs/public/notes/string-arraylist.md'),await fs.readFile(path.join(sourceRoot,'notes/09String和ArrayList.md'),'utf8'))
+await fs.writeFile(path.join(root,'docs/public/notes/gui.md'),await fs.readFile(path.join(sourceRoot,'notes/10GUI编程.md'),'utf8'))
 const original = await fs.readFile(path.join(sourceRoot,config.notesFile),'utf8')
 await fs.writeFile(path.join(root,'docs/public/source-notes.md'),original)
 await fs.writeFile(path.join(generated,'sources.json'),JSON.stringify(sources,null,2))
 await fs.writeFile(path.join(generated,'meta.json'),JSON.stringify({
-  sourceRoot:config.sourceRoot,note:config.notesFile,basicSourceCount:10,flowSourceCount:10,oopSourceCount:11,advancedSourceCount:20,interfaceSourceCount:12,practiceSourceCount:9,innerSourceCount:17,functionalSourceCount:6,polymorphismSourceCount:1,sourceCount:new Set(entries.map(e=>e[1])).size,syncedAt:new Date().toISOString()
+  sourceRoot:config.sourceRoot,note:config.notesFile,basicSourceCount:10,flowSourceCount:10,oopSourceCount:11,advancedSourceCount:20,interfaceSourceCount:12,practiceSourceCount:9,innerSourceCount:17,functionalSourceCount:6,polymorphismSourceCount:1,stringSourceCount:6,guiSourceCount:10,sourceCount:new Set(entries.map(e=>e[1])).size,syncedAt:new Date().toISOString()
 },null,2))
 console.log('已只读同步 '+new Set(entries.map(e=>e[1])).size+' 个 Java 源文件和已整理章节的原笔记；原项目未修改。')

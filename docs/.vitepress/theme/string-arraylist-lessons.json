@@ -1,0 +1,47 @@
+[
+  {
+    "slug": "string-create",
+    "title": "String 的创建与不可变",
+    "description": "字面量、构造方法和字符编码"
+  },
+  {
+    "slug": "string-compare",
+    "title": "内容比较与常量池",
+    "description": "equals 与 == 到底比较什么"
+  },
+  {
+    "slug": "string-search",
+    "title": "长度、查找与截取",
+    "description": "下标和 substring 的结束位置"
+  },
+  {
+    "slug": "string-transform",
+    "title": "替换、空白、拆分与转换",
+    "description": "常用 String API 的返回值和输入规则"
+  },
+  {
+    "slug": "string-practice",
+    "title": "登录名与号码脱敏",
+    "description": "把 equals 和 substring 放进小练习"
+  },
+  {
+    "slug": "arraylist-basics",
+    "title": "ArrayList 的创建与遍历",
+    "description": "泛型、可变长度、size 和 get"
+  },
+  {
+    "slug": "arraylist-mutate",
+    "title": "添加、修改与删除",
+    "description": "插入和删除后，下标怎样变化"
+  },
+  {
+    "slug": "arraylist-apis",
+    "title": "ArrayList 常用 API",
+    "description": "查找、排序、转换和易错重载"
+  },
+  {
+    "slug": "summary",
+    "title": "本章速查与自测",
+    "description": "String 与 ArrayList 何时各自使用"
+  }
+]
