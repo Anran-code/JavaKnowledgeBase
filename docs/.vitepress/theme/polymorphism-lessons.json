@@ -1,0 +1,17 @@
+[
+  {
+    "slug": "forms",
+    "title": "三种运行时多态",
+    "description": "普通父类、抽象类与接口"
+  },
+  {
+    "slug": "dispatch",
+    "title": "方法分派与安全转型",
+    "description": "编译看左、实例方法运行看右"
+  },
+  {
+    "slug": "design",
+    "title": "多态怎样帮助扩展",
+    "description": "宠物练习、重载与运行时多态"
+  }
+]

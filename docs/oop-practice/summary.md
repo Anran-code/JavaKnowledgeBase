@@ -6,7 +6,7 @@ prev:
   link: /oop-practice/interaction
 next:
   text: 下一章：内部类
-  link: /chapters/inner-classes
+  link: /inner-classes/
 ---
 <ReadingTools chapter="面向对象与接口实践" chapterLink="/oop-practice/" />
 
@@ -31,7 +31,7 @@ next:
 
 若想继续练习，可让一台设备重写 `press()` 并观察 `control(Device)` 的运行结果，再把输入用的 Scanner 提到入口统一创建。这些是后续练习建议，页面展示的源码仍是当前原版。
 
-[下一章：内部类](/chapters/inner-classes)继续整理成员内部类、静态内部类和匿名内部类。
+[下一章：内部类](/inner-classes/)继续整理成员内部类、静态内部类和匿名内部类。
 
 ---
 依据：`notes/06面向对象与接口实践.md` 与 `08-interface` 的实际源码。[下载原笔记](/notes/oop-practice.md){download} · [返回本章目录](/oop-practice/)

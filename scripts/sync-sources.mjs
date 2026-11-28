@@ -81,7 +81,31 @@ const entries = [
   ["home-tv", "08-interface/src/com/ranan/practice/Television.java", 3, 14],
   ["home-air", "08-interface/src/com/ranan/practice/AirCondition.java", 3, 14],
   ["home-controller", "08-interface/src/com/ranan/practice/SmartHomeControl.java", 5, 44],
-  ["home-test", "08-interface/src/com/ranan/practice/Test.java", 3, 32]
+  ["home-test", "08-interface/src/com/ranan/practice/Test.java", 3, 32],
+  ["inner-outer", "09-more-advanced-oop2/src/com/ranan/innerclass/Outer.java", 3, 34],
+  ["inner-member-demo", "09-more-advanced-oop2/src/com/ranan/innerclass/InnerClassDemo1.java", 3, 14],
+  ["inner-heart", "09-more-advanced-oop2/src/com/ranan/innerclass/People.java", 3, 19],
+  ["inner-static-outer", "09-more-advanced-oop2/src/com/ranan/innerclass2/Outer.java", 3, 15],
+  ["inner-static-demo", "09-more-advanced-oop2/src/com/ranan/innerclass2/InnerClassDemo.java", 3, 8],
+  ["inner-animal", "09-more-advanced-oop2/src/com/ranan/innerclass3/Animal.java", 3, 5],
+  ["inner-anon-animal", "09-more-advanced-oop2/src/com/ranan/innerclass3/Test.java", 3, 16],
+  ["inner-anon-interface", "09-more-advanced-oop2/src/com/ranan/innerclass3/Test2.java", 3, 27],
+  ["inner-listener", "09-more-advanced-oop2/src/com/ranan/innerclass3/Test3.java", 18, 35],
+  ["inner-sort", "09-more-advanced-oop2/src/com/ranan/innerclass3/Test4.java", 17, 45],
+  ["inner-stu", "09-more-advanced-oop2/src/com/ranan/innerclass3/Stu.java", 3, 59],
+  ["pet-trainable", "09-more-advanced-oop2/src/com/ranan/practice/Trainable.java", 3, 5],
+  ["pet-base", "09-more-advanced-oop2/src/com/ranan/practice/Pet.java", 3, 44],
+  ["pet-cat", "09-more-advanced-oop2/src/com/ranan/practice/Cat.java", 3, 29],
+  ["pet-dog", "09-more-advanced-oop2/src/com/ranan/practice/Dog.java", 3, 29],
+  ["pet-comparator", "09-more-advanced-oop2/src/com/ranan/practice/PetScoreComparator.java", 5, 10],
+  ["pet-test", "09-more-advanced-oop2/src/com/ranan/practice/Test.java", 5, 36],
+  ["fn-intro", "10-lambda/src/com/ranan/lambda/LambdaDemo1.java", 3, 38],
+  ["fn-sort", "10-lambda/src/com/ranan/lambda/LambdaDemo2.java", 17, 50],
+  ["fn-static", "10-lambda/src/com/ranan/method1reference/Demo1.java", 5, 27],
+  ["fn-stu", "10-lambda/src/com/ranan/method1reference/Stu.java", 60, 63],
+  ["fn-instance", "10-lambda/src/com/ranan/method1reference/Demo2.java", 6, 22],
+  ["fn-constructor", "10-lambda/src/com/ranan/method1reference/Demo3.java", 3, 50],
+  ["poly-cast", "06-advanced-oop/src/com/ranan/polomorphsm2/Test.java", 3, 22]
 ]
 const generated = path.join(root, 'docs/.vitepress/theme/generated')
 const downloads = path.join(root, 'docs/public/sources')
@@ -104,10 +128,13 @@ await fs.writeFile(path.join(root,'docs/public/notes/objects.md'),await fs.readF
 await fs.writeFile(path.join(root,'docs/public/notes/advanced-oop.md'),await fs.readFile(path.join(sourceRoot,'notes/04高级面向对象.md'),'utf8'))
 await fs.writeFile(path.join(root,'docs/public/notes/interfaces.md'),await fs.readFile(path.join(sourceRoot,'notes/05接口.md'),'utf8'))
 await fs.writeFile(path.join(root,'docs/public/notes/oop-practice.md'),await fs.readFile(path.join(sourceRoot,'notes/06面向对象与接口实践.md'),'utf8'))
+await fs.writeFile(path.join(root,'docs/public/notes/inner-classes.md'),await fs.readFile(path.join(sourceRoot,'notes/07内部类.md'),'utf8'))
+await fs.writeFile(path.join(root,'docs/public/notes/functional.md'),await fs.readFile(path.join(sourceRoot,'notes/08函数式编程.md'),'utf8'))
+await fs.writeFile(path.join(root,'docs/public/notes/polymorphism.md'),await fs.readFile(path.join(sourceRoot,'notes/多态.md'),'utf8'))
 const original = await fs.readFile(path.join(sourceRoot,config.notesFile),'utf8')
 await fs.writeFile(path.join(root,'docs/public/source-notes.md'),original)
 await fs.writeFile(path.join(generated,'sources.json'),JSON.stringify(sources,null,2))
 await fs.writeFile(path.join(generated,'meta.json'),JSON.stringify({
-  sourceRoot:config.sourceRoot,note:config.notesFile,basicSourceCount:10,flowSourceCount:10,oopSourceCount:11,advancedSourceCount:20,interfaceSourceCount:12,practiceSourceCount:9,sourceCount:new Set(entries.map(e=>e[1])).size,syncedAt:new Date().toISOString()
+  sourceRoot:config.sourceRoot,note:config.notesFile,basicSourceCount:10,flowSourceCount:10,oopSourceCount:11,advancedSourceCount:20,interfaceSourceCount:12,practiceSourceCount:9,innerSourceCount:17,functionalSourceCount:6,polymorphismSourceCount:1,sourceCount:new Set(entries.map(e=>e[1])).size,syncedAt:new Date().toISOString()
 },null,2))
 console.log('已只读同步 '+new Set(entries.map(e=>e[1])).size+' 个 Java 源文件和已整理章节的原笔记；原项目未修改。')

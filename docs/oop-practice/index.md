@@ -24,4 +24,4 @@ next:
 
 本章关联 9 个源码展示项，保留你的原始写法；扩展说明会和原代码区分。[下载原始笔记](/notes/oop-practice.md){download} · [查看源码索引](/sources) · [返回总目录](/)
 
-下一章：[内部类](/chapters/inner-classes)
+下一章：[内部类](/inner-classes/)

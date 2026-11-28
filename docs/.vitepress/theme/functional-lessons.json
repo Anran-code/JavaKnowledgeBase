@@ -1,0 +1,37 @@
+[
+  {
+    "slug": "interface",
+    "title": "函数式接口与 Lambda",
+    "description": "把一段行为交给只有一个抽象方法的接口"
+  },
+  {
+    "slug": "syntax",
+    "title": "Lambda 的写法与简化",
+    "description": "参数推断、大括号和 return"
+  },
+  {
+    "slug": "sorting",
+    "title": "排序的三种写法",
+    "description": "匿名内部类、Lambda 与静态方法引用"
+  },
+  {
+    "slug": "static-reference",
+    "title": "静态方法引用",
+    "description": "已有比较方法怎样直接交给 sort"
+  },
+  {
+    "slug": "instance-reference",
+    "title": "特定类型的实例方法引用",
+    "description": "String::compareToIgnoreCase 的参数映射"
+  },
+  {
+    "slug": "constructor-reference",
+    "title": "构造器引用",
+    "description": "CarFactory 与 Car::new"
+  },
+  {
+    "slug": "summary",
+    "title": "函数式编程小结",
+    "description": "按行为复杂度选择清楚的写法"
+  }
+]

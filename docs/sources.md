@@ -296,3 +296,113 @@ outline: [2, 2]
 ### Test.java · home-test
 
 <SourceCode id="home-test" />
+
+## 第七章：内部类与宠物练习
+
+[进入本章](/inner-classes/)
+
+### Outer.java · inner-outer
+
+<SourceCode id="inner-outer" />
+
+### InnerClassDemo1.java · inner-member-demo
+
+<SourceCode id="inner-member-demo" />
+
+### People.java · inner-heart
+
+<SourceCode id="inner-heart" />
+
+### Outer.java · inner-static-outer
+
+<SourceCode id="inner-static-outer" />
+
+### InnerClassDemo.java · inner-static-demo
+
+<SourceCode id="inner-static-demo" />
+
+### Animal.java · inner-animal
+
+<SourceCode id="inner-animal" />
+
+### Test.java · inner-anon-animal
+
+<SourceCode id="inner-anon-animal" />
+
+### Test2.java · inner-anon-interface
+
+<SourceCode id="inner-anon-interface" />
+
+### Test3.java · inner-listener
+
+<SourceCode id="inner-listener" />
+
+### Test4.java · inner-sort
+
+<SourceCode id="inner-sort" />
+
+### Stu.java · inner-stu
+
+<SourceCode id="inner-stu" />
+
+### Trainable.java · pet-trainable
+
+<SourceCode id="pet-trainable" />
+
+### Pet.java · pet-base
+
+<SourceCode id="pet-base" />
+
+### Cat.java · pet-cat
+
+<SourceCode id="pet-cat" />
+
+### Dog.java · pet-dog
+
+<SourceCode id="pet-dog" />
+
+### PetScoreComparator.java · pet-comparator
+
+<SourceCode id="pet-comparator" />
+
+### Test.java · pet-test
+
+<SourceCode id="pet-test" />
+
+
+## 第八章：函数式编程
+
+[进入本章](/functional/)
+
+### LambdaDemo1.java · fn-intro
+
+<SourceCode id="fn-intro" />
+
+### LambdaDemo2.java · fn-sort
+
+<SourceCode id="fn-sort" />
+
+### Demo1.java · fn-static
+
+<SourceCode id="fn-static" />
+
+### Stu.java · fn-stu
+
+<SourceCode id="fn-stu" />
+
+### Demo2.java · fn-instance
+
+<SourceCode id="fn-instance" />
+
+### Demo3.java · fn-constructor
+
+<SourceCode id="fn-constructor" />
+
+
+## 多态专题
+
+[进入本章](/polymorphism/)
+
+### Test.java · poly-cast
+
+<SourceCode id="poly-cast" />

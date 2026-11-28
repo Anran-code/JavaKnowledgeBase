@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "member",
+    "title": "成员内部类与外部对象",
+    "description": "先有外部类对象，再创建依附它的内部类"
+  },
+  {
+    "slug": "static",
+    "title": "静态内部类",
+    "description": "不依附外部对象时，访问规则怎样变化"
+  },
+  {
+    "slug": "anonymous",
+    "title": "匿名子类与匿名实现类",
+    "description": "只用一次的实现可以当场创建"
+  },
+  {
+    "slug": "callbacks",
+    "title": "事件监听与排序比较器",
+    "description": "匿名内部类作为方法参数"
+  },
+  {
+    "slug": "pets",
+    "title": "宠物训练综合练习",
+    "description": "抽象类、接口、比较器与匿名对象一起使用"
+  },
+  {
+    "slug": "summary",
+    "title": "内部类的选择与回顾",
+    "description": "比较四种写法并衔接 Lambda"
+  }
+]

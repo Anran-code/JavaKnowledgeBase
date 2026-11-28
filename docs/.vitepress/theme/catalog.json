@@ -90,8 +90,8 @@
         "modules": [
           "09-more-advanced-oop2"
         ],
-        "link": "/chapters/inner-classes",
-        "ready": false
+        "link": "/inner-classes/",
+        "ready": true
       },
       {
         "slug": "functional",
@@ -101,8 +101,8 @@
         "modules": [
           "10-lambda"
         ],
-        "link": "/chapters/functional",
-        "ready": false
+        "link": "/functional/",
+        "ready": true
       },
       {
         "slug": "polymorphism",
@@ -111,10 +111,12 @@
         "note": "多态.md",
         "modules": [
           "06-advanced-oop",
-          "08-interface"
+          "07-more-advanced-oop",
+          "08-interface",
+          "09-more-advanced-oop2"
         ],
-        "link": "/chapters/polymorphism",
-        "ready": false
+        "link": "/polymorphism/",
+        "ready": true
       }
     ]
   },
