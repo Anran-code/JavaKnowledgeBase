@@ -1,0 +1,434 @@
+{
+  "exceptions": {
+    "title": "异常",
+    "partTitle": "异常与集合",
+    "partLink": "/parts/collections",
+    "note": "11异常.md",
+    "intro": "# Java 异常笔记\n\n本章对应 `13-collection/src/com/ranan/exception` 中的练习：认识常见异常、`try-catch`、`throw` 与 `throws`、自定义异常，以及两种异常处理思路。",
+    "lessons": [
+      {
+        "slug": "topic-01",
+        "title": "异常分类与处理责任",
+        "description": "受检异常、运行时异常，以及调用者的责任"
+      },
+      {
+        "slug": "topic-02",
+        "title": "捕获、抛出与声明",
+        "description": "try-catch、throw 和 throws 分别做什么"
+      },
+      {
+        "slug": "topic-03",
+        "title": "自定义异常",
+        "description": "把业务规则写成明确的异常类型"
+      },
+      {
+        "slug": "topic-04",
+        "title": "抛给上层或在当前层重试",
+        "description": "选择真正能处理问题的位置"
+      },
+      {
+        "slug": "topic-05",
+        "title": "项目里怎样处理异常",
+        "description": "用人事、图书与输入场景复盘边界"
+      }
+    ]
+  },
+  "generics": {
+    "title": "泛型",
+    "partTitle": "异常与集合",
+    "partLink": "/parts/collections",
+    "note": "12泛型.md",
+    "intro": "# 泛型与包装类笔记\n\n本章对应 `13-collection` 中的 `genericity`、`genericity2`、`genericity3` 和 `genericity4` 练习。",
+    "lessons": [
+      {
+        "slug": "topic-01",
+        "title": "泛型的目的与泛型类",
+        "description": "让容器保存的类型在编译期确定"
+      },
+      {
+        "slug": "topic-02",
+        "title": "泛型接口与泛型方法",
+        "description": "类型参数放在接口、类或方法的不同位置"
+      },
+      {
+        "slug": "topic-03",
+        "title": "通配符及上下限",
+        "description": "不变性、extends 和 super"
+      },
+      {
+        "slug": "topic-04",
+        "title": "包装类与类型转换",
+        "description": "基本类型怎样进入泛型容器"
+      }
+    ]
+  },
+  "collections": {
+    "title": "集合",
+    "partTitle": "异常与集合",
+    "partLink": "/parts/collections",
+    "note": "13集合.md",
+    "intro": "# Java 集合笔记\n\n本章对应 `13-collection` 的集合练习，以及 `14-map-stream` 中的 `hashset`、`map` 和 `practice` 练习，并结合两张课堂截图整理集合体系与常用方法。",
+    "lessons": [
+      {
+        "slug": "topic-01",
+        "title": "集合体系与 List、Set",
+        "description": "按顺序、重复与索引选择容器"
+      },
+      {
+        "slug": "topic-02",
+        "title": "Collection API 与遍历",
+        "description": "增删查、迭代器和遍历删除"
+      },
+      {
+        "slug": "topic-03",
+        "title": "LinkedList 作为队列和栈",
+        "description": "首尾操作对应的使用场景"
+      },
+      {
+        "slug": "topic-04",
+        "title": "电影管理练习",
+        "description": "从业务操作回看 ArrayList"
+      },
+      {
+        "slug": "topic-05",
+        "title": "Set 与去重顺序",
+        "description": "HashSet、LinkedHashSet、TreeSet"
+      },
+      {
+        "slug": "topic-06",
+        "title": "Map 的键值关系",
+        "description": "根据键查值、遍历与排序"
+      },
+      {
+        "slug": "topic-07",
+        "title": "景点统计练习",
+        "description": "用 Map 汇总出现次数"
+      },
+      {
+        "slug": "topic-08",
+        "title": "集合选型总览",
+        "description": "按查找、顺序、去重和排序选型"
+      }
+    ]
+  },
+  "streams": {
+    "title": "Stream 流",
+    "partTitle": "异常与集合",
+    "partLink": "/parts/collections",
+    "note": "14Stream流.md",
+    "intro": "# Stream 流笔记\n\n本章对应 `14-map-stream/src/com/ranan/stream` 中的 `StreamDemo1`～`StreamDemo4`，也记录 `testdemo` 的集合工具和扑克牌练习中用到的比较器。",
+    "lessons": [
+      {
+        "slug": "topic-01",
+        "title": "Stream 流水线",
+        "description": "数据源、中间操作与终结操作"
+      },
+      {
+        "slug": "topic-02",
+        "title": "创建流与常见 API",
+        "description": "filter、map、sorted、limit 等"
+      },
+      {
+        "slug": "topic-03",
+        "title": "组合操作与接收结果",
+        "description": "对照 StreamDemo3 和 StreamDemo4"
+      },
+      {
+        "slug": "topic-04",
+        "title": "Collections 与扑克牌排序",
+        "description": "Comparable、Comparator 和独立比较器"
+      },
+      {
+        "slug": "topic-05",
+        "title": "Stream 使用总结",
+        "description": "什么时候用流，什么时候保留普通循环"
+      }
+    ]
+  },
+  "io": {
+    "title": "文件与 IO 流",
+    "partTitle": "IO 与并发网络",
+    "partLink": "/parts/systems",
+    "note": "15文件与IO流.md",
+    "intro": "# 文件与 IO 流笔记\n\n对应 `15-file-io` 中目前完成的 `File`、递归、字符编码、文件字节输入流和文件字节输出流示例。",
+    "lessons": [
+      {
+        "slug": "topic-01",
+        "title": "File、递归与编码",
+        "description": "路径对象、遍历和字符编码"
+      },
+      {
+        "slug": "topic-02",
+        "title": "字节流与文件复制",
+        "description": "输入输出流、资源关闭和复制"
+      },
+      {
+        "slug": "topic-03",
+        "title": "字符流与缓冲流",
+        "description": "按字符处理文本与缓冲层"
+      },
+      {
+        "slug": "topic-04",
+        "title": "乱序句子重排",
+        "description": "对照文件读写综合练习"
+      },
+      {
+        "slug": "topic-05",
+        "title": "转换流、数据流与 Commons IO",
+        "description": "编码转换、专用流和框架"
+      },
+      {
+        "slug": "topic-06",
+        "title": "IO 知识串联",
+        "description": "按数据类型和用途选择流"
+      }
+    ]
+  },
+  "threads": {
+    "title": "线程与线程池",
+    "partTitle": "IO 与并发网络",
+    "partLink": "/parts/systems",
+    "note": "16线程.md",
+    "intro": "# 线程笔记\n\n对应 `16-thread` 中的 `demo1create`～`demo8test`：线程创建、常用 API、线程安全、线程池及抢红包练习。",
+    "lessons": [
+      {
+        "slug": "topic-01",
+        "title": "线程创建与常用 API",
+        "description": "Runnable、Callable、start 与 join"
+      },
+      {
+        "slug": "topic-02",
+        "title": "共享数据与加锁",
+        "description": "锁对象、同步方法和 Lock"
+      },
+      {
+        "slug": "topic-03",
+        "title": "线程池",
+        "description": "任务执行与线程复用"
+      },
+      {
+        "slug": "topic-04",
+        "title": "抢红包综合练习",
+        "description": "并发分配、等待结束与金额汇总"
+      },
+      {
+        "slug": "topic-05",
+        "title": "线程排错与总结",
+        "description": "从共享资源判断同步范围"
+      }
+    ]
+  },
+  "network": {
+    "title": "网络通信",
+    "partTitle": "IO 与并发网络",
+    "partLink": "/parts/systems",
+    "note": "17网络通信.md",
+    "intro": "# 网络通信笔记\n\n对应 `17-net` 中的 `demo1inetaddress`～`demo7tcp4`：IP 地址、端口、UDP/TCP 通信、多客户端处理，以及浏览器访问和线程池优化。",
+    "lessons": [
+      {
+        "slug": "topic-01",
+        "title": "通信角色、地址与端口",
+        "description": "IP、端口和 InetAddress"
+      },
+      {
+        "slug": "topic-02",
+        "title": "UDP 数据包收发",
+        "description": "单次通信、循环通信与运行顺序"
+      },
+      {
+        "slug": "topic-03",
+        "title": "TCP 连接与多客户端",
+        "description": "Socket、服务端接入与线程"
+      },
+      {
+        "slug": "topic-04",
+        "title": "浏览器访问与线程池",
+        "description": "HTTP 请求与并发任务处理"
+      },
+      {
+        "slug": "topic-05",
+        "title": "客户端与服务端怎么确定",
+        "description": "绑定地址、访问地址与全章总结"
+      }
+    ]
+  },
+  "reflection": {
+    "title": "单元测试、反射与注解",
+    "partTitle": "反射与注解",
+    "partLink": "/parts/reflection",
+    "note": "18反射与注解.md",
+    "intro": "# 反射与注解笔记\n\n对应 `18-junit-reflect-annotation-proxy` 中的 `demo1junit`～`demo4proxy`，整理单元测试、反射、注解与 JDK 动态代理。",
+    "lessons": [
+      {
+        "slug": "topic-01",
+        "title": "JUnit 单元测试",
+        "description": "测试方法与断言的入口"
+      },
+      {
+        "slug": "topic-02",
+        "title": "反射获取类与成员",
+        "description": "Class 和 Declared 系列 API"
+      },
+      {
+        "slug": "topic-03",
+        "title": "构造器、字段和方法",
+        "description": "访问限制、泛型擦除与通用保存练习"
+      },
+      {
+        "slug": "topic-04",
+        "title": "定义并解析注解",
+        "description": "注解属性、元注解与反射读取"
+      },
+      {
+        "slug": "topic-05",
+        "title": "模拟 JUnit",
+        "description": "用注解标记、反射发现并调用方法"
+      },
+      {
+        "slug": "topic-06",
+        "title": "JDK 动态代理",
+        "description": "代理接口方法并统一记录耗时"
+      },
+      {
+        "slug": "topic-07",
+        "title": "反射与代理总结",
+        "description": "运行时发现信息与统一处理调用"
+      }
+    ]
+  },
+  "employee": {
+    "title": "人事管理系统",
+    "partTitle": "项目实战",
+    "partLink": "/parts/projects",
+    "note": "实战01-人事系统.md",
+    "intro": "# 实战01：人事管理系统\n\n这个项目用 Java Swing 实现一个简单的人事管理系统：用户登录或注册后，可以查看职员信息，并对职员进行搜索、添加、编辑和删除。当前版本的数据保存在程序内存中，没有接入数据库。",
+    "lessons": [
+      {
+        "slug": "topic-01",
+        "title": "项目结构与数据模型",
+        "description": "User、Employee 与集合的职责"
+      },
+      {
+        "slug": "topic-02",
+        "title": "登录注册与 Swing 布局",
+        "description": "登录流程和界面组织"
+      },
+      {
+        "slug": "topic-03",
+        "title": "表格数据与搜索",
+        "description": "ArrayList、TableModel 和过滤视图"
+      },
+      {
+        "slug": "topic-04",
+        "title": "员工增删改与项目边界",
+        "description": "弹窗输入、行映射和内存数据限制"
+      }
+    ]
+  },
+  "library": {
+    "title": "图书管理系统",
+    "partTitle": "项目实战",
+    "partLink": "/parts/projects",
+    "note": "实战02-图书管理系统.md",
+    "intro": "# 实战02：图书管理系统\n\n对应 `anran-library-sys`。使用 Swing 实现登录、注册、图书查询、借还书、充值、办卡和会员升级，并区分管理员与普通用户界面。当前数据保存在内存中。",
+    "lessons": [
+      {
+        "slug": "topic-01",
+        "title": "项目结构、继承与会员",
+        "description": "用户、会员、图书的对象关系"
+      },
+      {
+        "slug": "topic-02",
+        "title": "集合、借还书与会员升级",
+        "description": "共享状态与更新顺序"
+      },
+      {
+        "slug": "topic-03",
+        "title": "管理界面与搜索",
+        "description": "按钮事件、表格行和当前记录"
+      },
+      {
+        "slug": "topic-04",
+        "title": "借阅汇总与项目边界",
+        "description": "多集合汇总、校验和初始数据"
+      }
+    ]
+  },
+  "chat": {
+    "title": "网络聊天室",
+    "partTitle": "项目实战",
+    "partLink": "/parts/projects",
+    "note": "实战03-网络聊天室.md",
+    "intro": "# 实战03：网络聊天室\n\n对应客户端 `anran-network-chat-sys` 和服务端 `anran-network-server-sys`。使用 Swing、TCP、线程、集合和文件流实现昵称登录、在线名单、群聊、私聊、未读提示与最近 50 条私聊历史。",
+    "lessons": [
+      {
+        "slug": "topic-01",
+        "title": "客户端、服务端与消息协议",
+        "description": "登录、线程分工和消息类型"
+      },
+      {
+        "slug": "topic-02",
+        "title": "群聊私聊与完整消息锁",
+        "description": "Socket 读取归口与发送错误"
+      },
+      {
+        "slug": "topic-03",
+        "title": "未读提示与最近历史",
+        "description": "样式、历史格式、去重和保留范围"
+      },
+      {
+        "slug": "topic-04",
+        "title": "聊天室技术复盘",
+        "description": "当前实现与后续可扩展之处"
+      }
+    ]
+  },
+  "syntax": {
+    "title": "语法与 ASCII",
+    "partTitle": "语法速查",
+    "partLink": "/parts/reference",
+    "note": "语法.md",
+    "intro": "# 语法笔记",
+    "lessons": [
+      {
+        "slug": "topic-01",
+        "title": "读取字符与数字",
+        "description": "从输入中拆出首字符和后续数字"
+      },
+      {
+        "slug": "topic-02",
+        "title": "ASCII 码速查",
+        "description": "数字、大小写字母与常见符号"
+      },
+      {
+        "slug": "topic-03",
+        "title": "StringBuilder",
+        "description": "可变字符序列与常用操作"
+      }
+    ]
+  },
+  "imports": {
+    "title": "类、包与模块导入",
+    "partTitle": "语法速查",
+    "partLink": "/parts/reference",
+    "note": "导入.md",
+    "intro": "# Java 类的导入笔记\n\n在 Java 中使用其他位置的类时，要区分三个概念：包、模块依赖和访问权限。",
+    "lessons": [
+      {
+        "slug": "topic-01",
+        "title": "同包与跨包导入",
+        "description": "包名、import 与访问修饰符"
+      },
+      {
+        "slug": "topic-02",
+        "title": "跨模块与访问权限",
+        "description": "项目依赖和可见性是两件事"
+      },
+      {
+        "slug": "topic-03",
+        "title": "导入规则速查",
+        "description": "三种情况与 module-info.java"
+      }
+    ]
+  }
+}

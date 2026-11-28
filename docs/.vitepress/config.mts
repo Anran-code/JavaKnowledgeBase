@@ -1,3 +1,4 @@
+import extendedLessons from './theme/extended-lessons.json'
 import stringLessons from './theme/string-arraylist-lessons.json'
 import guiLessons from './theme/gui-lessons.json'
 import innerLessons from './theme/inner-classes-lessons.json'
@@ -15,6 +16,15 @@ const lessons = [
  ['methods','方法与 static'],['overload','方法重载'],['input','Scanner 键盘输入'],
  ['random','Math 与随机数'],['arrays','数组与二维数组'],['operators','异或与格式化输出'],['practice','把基础串成一个练习']
 ]
+const extendedSidebar = Object.entries(extendedLessons).reduce((sidebar, [slug, chapter]) => {
+ const lessons = chapter.lessons
+ sidebar[`/${slug}/`] = [
+  {text:'返回总目录',link:'/'},
+  {text:chapter.partTitle,link:chapter.partLink},
+  {text:chapter.title,items:[{text:'本章导读',link:`/${slug}/`},...lessons.map(lesson=>({text:lesson.title,link:`/${slug}/${lesson.slug}`}))]}
+ ]
+ return sidebar
+}, {} as Record<string, any[]>)
 export default defineConfig({
  lang:'zh-CN',title:'安染的 Java 手册',description:'把学过的知识，和自己写过的代码放在一起。',
  cleanUrls:true,lastUpdated:false,srcExclude:['public/**'],
@@ -25,6 +35,7 @@ export default defineConfig({
   logo:'/book.svg',siteTitle:'安染的 Java 手册',
   nav:[{text:'总目录',link:'/',activeMatch:'^/$'},{text:'源码索引',link:'/sources'},{text:'整理说明',link:'/about'}],
   sidebar:{
+   ...extendedSidebar,
    '/string-arraylist/':[{text:'返回总目录',link:'/'},{text:'常用类与 GUI 分部',link:'/parts/desktop'},{text:'第九章 · String 与 ArrayList',items:[{text:'本章导读',link:'/string-arraylist/'},...stringLessons.map(l=>({text:l.title,link:'/string-arraylist/'+l.slug}))]}],
    '/gui/':[{text:'返回总目录',link:'/'},{text:'常用类与 GUI 分部',link:'/parts/desktop'},{text:'第十章 · GUI 编程',items:[{text:'本章导读',link:'/gui/'},...guiLessons.map(l=>({text:l.title,link:'/gui/'+l.slug}))]}],
    '/inner-classes/':[{text:'返回总目录',link:'/' },{text:'面向对象分部',link:'/parts/oop'},{text:'第七章 · 内部类',items:[{text:'本章导读',link:'/inner-classes/'},...innerLessons.map(l=>({text:l.title,link:'/inner-classes/'+l.slug}))]}],

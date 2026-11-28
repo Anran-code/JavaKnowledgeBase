@@ -121,7 +121,67 @@ const entries = [
   ["gui-keys", "12-GUI/src/com/ranan/event/Test.java", 32, 51],
   ["gui-listener-class", "12-GUI/src/com/ranan/event/Test2.java", 7, 45],
   ["gui-self", "12-GUI/src/com/ranan/event/LoginFrame.java", 8, 40],
-  ["gui-self-main", "12-GUI/src/com/ranan/event/Test3.java", 3, 10]
+  ["gui-self-main", "12-GUI/src/com/ranan/event/Test3.java", 3, 10],
+  ['exceptions-01','13-collection/src/com/ranan/exception/ExceptionDemo1.java',1,35],
+  ['exceptions-02','13-collection/src/com/ranan/exception/ExceptionDemo2.java',1,23],
+  ['exceptions-03','13-collection/src/com/ranan/exception/AgeIllegalException.java',1,13],
+  ['exceptions-04','13-collection/src/com/ranan/exception/ExceptionDemo5.java',1,28],
+  ['exceptions-05','13-collection/src/com/ranan/exception/ExceptionDemo4.java',1,25],
+  ['generics-01','13-collection/src/com/ranan/genericity/MyArrayList.java',1,21],
+  ['generics-02','13-collection/src/com/ranan/genericity2/Data.java',1,9],
+  ['generics-03','13-collection/src/com/ranan/genericity3/GenericDemo5.java',1,27],
+  ['generics-04','13-collection/src/com/ranan/genericity4/GenericDemo6.java',1,33],
+  ['collections-01','13-collection/src/com/ranan/collection/CollectionDemo1.java',1,29],
+  ['collections-02','13-collection/src/com/ranan/collection/CollectionTravelDemo4.java',1,35],
+  ['collections-03','13-collection/src/com/ranan/linklist/LinkListDemo1.java',1,22],
+  ['collections-04','13-collection/src/com/ranan/practice1/MovieService.java',1,35],
+  ['collections-05','14-map-stream/src/com/ranan/hashset/SetDemo1.java',1,35],
+  ['collections-06','14-map-stream/src/com/ranan/map/MapDemo1.java',1,21],
+  ['collections-07','14-map-stream/src/com/ranan/practice/Test.java',1,35],
+  ['collections-08','14-map-stream/src/com/ranan/map/MapTraverseDemo3.java',1,35],
+  ['streams-01','14-map-stream/src/com/ranan/stream/StreamDemo1.java',1,34],
+  ['streams-02','14-map-stream/src/com/ranan/stream/StreamDemo2.java',1,31],
+  ['streams-03','14-map-stream/src/com/ranan/stream/StreamDemo4.java',1,35],
+  ['streams-04','14-map-stream/src/com/ranan/test/CardComparator.java',1,26],
+  ['streams-05','14-map-stream/src/com/ranan/stream/StreamDemo3.java',1,35],
+  ['io-01','15-file-io/src/com/ranan/demo1file/FileDemo1.java',1,35],
+  ['io-02','15-file-io/src/com/ranan/demo6copy/CopyDemo2.java',1,35],
+  ['io-03','15-file-io/src/com/ranan/demo7filereader/FileReaderDemo1.java',1,24],
+  ['io-04','15-file-io/src/com/ranan/demo11bufferedwriter/BufferedTest2.java',1,35],
+  ['io-05','15-file-io/src/com/ranan/demo14commonsioframe/CommonsIoDemo1.java',1,18],
+  ['io-06','15-file-io/src/com/ranan/demo12inputstreamreader/Demo1.java',1,26],
+  ['threads-01','16-thread/src/com/ranan/demo1create/ThreadDemo1.java',1,26],
+  ['threads-02','16-thread/src/com/ranan/demo4synchronized_code/Account.java',1,30],
+  ['threads-03','16-thread/src/com/ranan/demo7executorService/ExecutorServiceDemo1.java',1,35],
+  ['threads-04','16-thread/src/com/ranan/demo8test/ThreadTest.java',1,35],
+  ['threads-05','16-thread/src/com/ranan/demo8test/PeopleGetRedPacket.java',1,35],
+  ['network-01','17-net/src/com/ranan/demo1inetaddress/InetAddressDemo1.java',1,31],
+  ['network-02','17-net/src/com/ranan/demo2udp1/UDPClientDemo1.java',1,27],
+  ['network-03','17-net/src/com/ranan/demo4tcp1/TCPServiceDemo2.java',1,27],
+  ['network-04','17-net/src/com/ranan/demo7tcp4/ServerReader.java',1,35],
+  ['network-05','17-net/src/com/ranan/demo7tcp4/TCPServiceDemo2.java',1,25],
+  ['reflection-01','18-junit-reflect-annotation-proxy/src/com/ranan/demo1junit/StringUtilTest.java',1,32],
+  ['reflection-02','18-junit-reflect-annotation-proxy/src/com/ranan/demo2reflect/ReflectDemo1.java',1,19],
+  ['reflection-03','18-junit-reflect-annotation-proxy/src/com/ranan/demo2reflect/SaveObjectFrame.java',1,32],
+  ['reflection-04','18-junit-reflect-annotation-proxy/src/com/ranan/demo3annotation/AnnotationDemo3.java',1,35],
+  ['reflection-05','18-junit-reflect-annotation-proxy/src/com/ranan/demo3annotation/AnnotationDemo4.java',1,35],
+  ['reflection-06','18-junit-reflect-annotation-proxy/src/com/ranan/demo5proxy2/ProxyUtil.java',1,33],
+  ['reflection-07','18-junit-reflect-annotation-proxy/src/com/ranan/demo5proxy2/UserServiceImp.java',1,35],
+  ['employee-01','anran-employee-sys/src/com/ranan/bean/Employee.java',1,35],
+  ['employee-02','anran-employee-sys/src/com/ranan/bean/User.java',1,35],
+  ['employee-03','anran-employee-sys/src/com/ranan/ui/EmployeeSystemFrame.java',70,104],
+  ['employee-04','anran-employee-sys/src/com/ranan/ui/EditEmployeeUI.java',1,35],
+  ['library-01','anran-library-sys/src/com/ranan/library/bean/Member.java',1,35],
+  ['library-02','anran-library-sys/src/com/ranan/library/bean/VipUser.java',1,35],
+  ['library-03','anran-library-sys/src/com/ranan/library/ui/UserLibrarySystemFrame.java',1,35],
+  ['library-04','anran-library-sys/src/com/ranan/library/ui/AdminLibrarySystemFrame.java',1,35],
+  ['chat-01','anran-network-chat-sys/src/com/ranan/gui/ChatEntryFrame.java',1,35],
+  ['chat-02','anran-network-server-sys/src/com/ranan/ServerReaderThread.java',1,35],
+  ['chat-03','anran-network-server-sys/src/com/ranan/PrivateHistoryStore.java',1,35],
+  ['chat-04','anran-network-chat-sys/src/com/ranan/gui/ClientChatFrame.java',1,35],
+  ['syntax-01','03-flow-control/src/com/ranan/obj/practice/VerificationCode.java',1,35],
+  ['syntax-02','02-basic/src/com/ranan/obj/basic/Basic.java',1,34],
+  ['syntax-03','03-flow-control/src/com/ranan/obj/practice/VerificationCode.java',1,35],
 ]
 const generated = path.join(root, 'docs/.vitepress/theme/generated')
 const downloads = path.join(root, 'docs/public/sources')
@@ -149,6 +209,19 @@ await fs.writeFile(path.join(root,'docs/public/notes/functional.md'),await fs.re
 await fs.writeFile(path.join(root,'docs/public/notes/polymorphism.md'),await fs.readFile(path.join(sourceRoot,'notes/多态.md'),'utf8'))
 await fs.writeFile(path.join(root,'docs/public/notes/string-arraylist.md'),await fs.readFile(path.join(sourceRoot,'notes/09String和ArrayList.md'),'utf8'))
 await fs.writeFile(path.join(root,'docs/public/notes/gui.md'),await fs.readFile(path.join(sourceRoot,'notes/10GUI编程.md'),'utf8'))
+await fs.writeFile(path.join(root,'docs/public/notes/exceptions.md'),await fs.readFile(path.join(sourceRoot,'notes/11异常.md'),'utf8'))
+await fs.writeFile(path.join(root,'docs/public/notes/generics.md'),await fs.readFile(path.join(sourceRoot,'notes/12泛型.md'),'utf8'))
+await fs.writeFile(path.join(root,'docs/public/notes/collections.md'),await fs.readFile(path.join(sourceRoot,'notes/13集合.md'),'utf8'))
+await fs.writeFile(path.join(root,'docs/public/notes/streams.md'),await fs.readFile(path.join(sourceRoot,'notes/14Stream流.md'),'utf8'))
+await fs.writeFile(path.join(root,'docs/public/notes/io.md'),await fs.readFile(path.join(sourceRoot,'notes/15文件与IO流.md'),'utf8'))
+await fs.writeFile(path.join(root,'docs/public/notes/threads.md'),await fs.readFile(path.join(sourceRoot,'notes/16线程.md'),'utf8'))
+await fs.writeFile(path.join(root,'docs/public/notes/network.md'),await fs.readFile(path.join(sourceRoot,'notes/17网络通信.md'),'utf8'))
+await fs.writeFile(path.join(root,'docs/public/notes/reflection.md'),await fs.readFile(path.join(sourceRoot,'notes/18反射与注解.md'),'utf8'))
+await fs.writeFile(path.join(root,'docs/public/notes/employee.md'),await fs.readFile(path.join(sourceRoot,'notes/实战01-人事系统.md'),'utf8'))
+await fs.writeFile(path.join(root,'docs/public/notes/library.md'),await fs.readFile(path.join(sourceRoot,'notes/实战02-图书管理系统.md'),'utf8'))
+await fs.writeFile(path.join(root,'docs/public/notes/chat.md'),await fs.readFile(path.join(sourceRoot,'notes/实战03-网络聊天室.md'),'utf8'))
+await fs.writeFile(path.join(root,'docs/public/notes/syntax.md'),await fs.readFile(path.join(sourceRoot,'notes/语法.md'),'utf8'))
+await fs.writeFile(path.join(root,'docs/public/notes/imports.md'),await fs.readFile(path.join(sourceRoot,'notes/导入.md'),'utf8'))
 const original = await fs.readFile(path.join(sourceRoot,config.notesFile),'utf8')
 await fs.writeFile(path.join(root,'docs/public/source-notes.md'),original)
 await fs.writeFile(path.join(generated,'sources.json'),JSON.stringify(sources,null,2))

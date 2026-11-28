@@ -164,8 +164,8 @@
         "modules": [
           "13-collection"
         ],
-        "link": "/chapters/exceptions",
-        "ready": false
+        "link": "/exceptions/",
+        "ready": true
       },
       {
         "slug": "generics",
@@ -175,8 +175,8 @@
         "modules": [
           "13-collection"
         ],
-        "link": "/chapters/generics",
-        "ready": false
+        "link": "/generics/",
+        "ready": true
       },
       {
         "slug": "collections",
@@ -187,8 +187,8 @@
           "13-collection",
           "14-map-stream"
         ],
-        "link": "/chapters/collections",
-        "ready": false
+        "link": "/collections/",
+        "ready": true
       },
       {
         "slug": "streams",
@@ -198,8 +198,8 @@
         "modules": [
           "14-map-stream"
         ],
-        "link": "/chapters/streams",
-        "ready": false
+        "link": "/streams/",
+        "ready": true
       }
     ]
   },
@@ -217,8 +217,8 @@
         "modules": [
           "15-file-io"
         ],
-        "link": "/chapters/io",
-        "ready": false
+        "link": "/io/",
+        "ready": true
       },
       {
         "slug": "threads",
@@ -228,8 +228,8 @@
         "modules": [
           "16-thread"
         ],
-        "link": "/chapters/threads",
-        "ready": false
+        "link": "/threads/",
+        "ready": true
       },
       {
         "slug": "network",
@@ -239,8 +239,8 @@
         "modules": [
           "17-net"
         ],
-        "link": "/chapters/network",
-        "ready": false
+        "link": "/network/",
+        "ready": true
       }
     ]
   },
@@ -254,12 +254,12 @@
         "slug": "reflection",
         "number": "18",
         "title": "单元测试、反射与注解",
-        "note": null,
+        "note": "18反射与注解.md",
         "modules": [
           "18-junit-reflect-annotation-proxy"
         ],
-        "link": "/chapters/reflection",
-        "ready": false
+        "link": "/reflection/",
+        "ready": true
       }
     ]
   },
@@ -277,31 +277,31 @@
         "modules": [
           "anran-employee-sys"
         ],
-        "link": "/chapters/employee",
-        "ready": false
+        "link": "/employee/",
+        "ready": true
       },
       {
         "slug": "library",
         "number": "实战 02",
         "title": "图书管理系统",
-        "note": null,
+        "note": "实战02-图书管理系统.md",
         "modules": [
           "anran-library-sys"
         ],
-        "link": "/chapters/library",
-        "ready": false
+        "link": "/library/",
+        "ready": true
       },
       {
         "slug": "chat",
         "number": "实战 03",
         "title": "网络聊天室",
-        "note": null,
+        "note": "实战03-网络聊天室.md",
         "modules": [
           "anran-network-chat-sys",
           "anran-network-server-sys"
         ],
-        "link": "/chapters/chat",
-        "ready": false
+        "link": "/chat/",
+        "ready": true
       }
     ]
   },
@@ -317,8 +317,8 @@
         "title": "语法与 ASCII",
         "note": "语法.md",
         "modules": [],
-        "link": "/chapters/syntax",
-        "ready": false
+        "link": "/syntax/",
+        "ready": true
       },
       {
         "slug": "imports",
@@ -326,8 +326,8 @@
         "title": "类、包与模块导入",
         "note": "导入.md",
         "modules": [],
-        "link": "/chapters/imports",
-        "ready": false
+        "link": "/imports/",
+        "ready": true
       }
     ]
   }
