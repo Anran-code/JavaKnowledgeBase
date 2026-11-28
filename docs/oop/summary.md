@@ -6,7 +6,7 @@ prev:
   link: /oop/movie-system
 next:
   text: 下一章：高级面向对象
-  link: /chapters/advanced-oop
+  link: /advanced-oop/
 ---
 <ReadingTools chapter="面向对象" chapterLink="/oop/" />
 
@@ -62,7 +62,7 @@ next:
 
 ## 下一章会接上什么？
 
-[高级面向对象](/chapters/advanced-oop)会继续整理继承、重写等内容；接口与多态在后续章节展开。本章先把对象、引用和实例成员理解扎实。
+[高级面向对象](/advanced-oop/)会继续整理继承、重写等内容；接口与多态在后续章节展开。本章先把对象、引用和实例成员理解扎实。
 
 ---
 依据：`notes/03面向对象.md` 与 `05-oop` 实际源码。[下载原笔记](/notes/objects.md){download} · [返回本章目录](/oop/)

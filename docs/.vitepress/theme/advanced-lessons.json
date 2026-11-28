@@ -1,0 +1,47 @@
+[
+  {
+    "slug": "inheritance",
+    "title": "继承与访问权限",
+    "description": "复用父类成员，分清 private、protected 与包访问"
+  },
+  {
+    "slug": "construction",
+    "title": "super 与 this 构造链",
+    "description": "父类先初始化，构造方法之间如何复用"
+  },
+  {
+    "slug": "overriding",
+    "title": "方法重写",
+    "description": "同名方法如何替换，以及 @Override 的帮助"
+  },
+  {
+    "slug": "polymorphism",
+    "title": "多态与转型",
+    "description": "父类引用、子类对象，方法与字段的区别"
+  },
+  {
+    "slug": "cards",
+    "title": "银行卡练习复盘",
+    "description": "银卡与金卡如何共享状态、各自计算消费"
+  },
+  {
+    "slug": "final-singleton",
+    "title": "final 与单例",
+    "description": "不可重写、引用固定，以及唯一实例"
+  },
+  {
+    "slug": "enums",
+    "title": "枚举与固定选项",
+    "description": "用 Direction 约束可选值"
+  },
+  {
+    "slug": "abstract",
+    "title": "抽象类与模板方法",
+    "description": "共同流程放父类，不同实现交给子类"
+  },
+  {
+    "slug": "summary",
+    "title": "本章总结与自测",
+    "description": "把继承、重写、多态和抽象串起来"
+  }
+]

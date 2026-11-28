@@ -119,3 +119,87 @@ outline: [2, 2]
 ### practice/Practice.java
 
 <SourceCode id="oop-practice" />
+
+## 第四章：高级面向对象
+
+[进入本章](/advanced-oop/)
+
+### People.java · adv-people
+
+<SourceCode id="adv-people" />
+
+### Teacher.java · adv-teacher
+
+<SourceCode id="adv-teacher" />
+
+### People.java · adv-constructor-people
+
+<SourceCode id="adv-constructor-people" />
+
+### Teacher.java · adv-constructor-teacher
+
+<SourceCode id="adv-constructor-teacher" />
+
+### Test.java · adv-super
+
+<SourceCode id="adv-super" />
+
+### Student.java · adv-brother
+
+<SourceCode id="adv-brother" />
+
+### Test.java · adv-override
+
+<SourceCode id="adv-override" />
+
+### Animal.java · adv-animal
+
+<SourceCode id="adv-animal" />
+
+### Wolf.java · adv-wolf
+
+<SourceCode id="adv-wolf" />
+
+### Test.java · adv-poly-test
+
+<SourceCode id="adv-poly-test" />
+
+### Card.java · adv-card
+
+<SourceCode id="adv-card" />
+
+### SilverCard.java · adv-silver
+
+<SourceCode id="adv-silver" />
+
+### GoldenCard.java · adv-gold
+
+<SourceCode id="adv-gold" />
+
+### FinalDemo.java · adv-final
+
+<SourceCode id="adv-final" />
+
+### A.java · adv-single-a
+
+<SourceCode id="adv-single-a" />
+
+### B.java · adv-single-b
+
+<SourceCode id="adv-single-b" />
+
+### Direction.java · adv-direction
+
+<SourceCode id="adv-direction" />
+
+### Test2.java · adv-enum-test
+
+<SourceCode id="adv-enum-test" />
+
+### Animal.java · adv-abstract-animal
+
+<SourceCode id="adv-abstract-animal" />
+
+### Dog.java · adv-abstract-dog
+
+<SourceCode id="adv-abstract-dog" />

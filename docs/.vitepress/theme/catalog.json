@@ -57,8 +57,8 @@
           "06-advanced-oop",
           "07-more-advanced-oop"
         ],
-        "link": "/chapters/advanced-oop",
-        "ready": false
+        "link": "/advanced-oop/",
+        "ready": true
       },
       {
         "slug": "interfaces",

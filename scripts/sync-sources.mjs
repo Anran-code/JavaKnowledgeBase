@@ -40,7 +40,27 @@ const entries = [
   ["oop-movie", "05-oop/src/com/ranan/practice/Movie.java", 3, 15],
   ["oop-movie-system", "05-oop/src/com/ranan/practice/MovieSystem.java", 4, 26],
   ["oop-movie-search", "05-oop/src/com/ranan/practice/MovieSystem.java", 50, 62],
-  ["oop-practice", "05-oop/src/com/ranan/practice/Practice.java", 5, 29]
+  ["oop-practice", "05-oop/src/com/ranan/practice/Practice.java", 5, 29],
+  ["adv-people", "06-advanced-oop/src/com/ranan/extends1/People.java", 3, 20],
+  ["adv-teacher", "06-advanced-oop/src/com/ranan/extends1/Teacher.java", 3, 13],
+  ["adv-constructor-people", "06-advanced-oop/src/com/ranan/constructor/People.java", 3, 15],
+  ["adv-constructor-teacher", "06-advanced-oop/src/com/ranan/constructor/Teacher.java", 3, 15],
+  ["adv-super", "06-advanced-oop/src/com/ranan/extends4/Test.java", 10, 32],
+  ["adv-brother", "06-advanced-oop/src/com/ranan/brother_constructor/Student.java", 9, 21],
+  ["adv-override", "06-advanced-oop/src/com/ranan/override/Test.java", 10, 21],
+  ["adv-animal", "06-advanced-oop/src/com/ranan/polymorphsm1/Animal.java", 3, 9],
+  ["adv-wolf", "06-advanced-oop/src/com/ranan/polymorphsm1/Wolf.java", 3, 14],
+  ["adv-poly-test", "06-advanced-oop/src/com/ranan/polymorphsm1/Test.java", 4, 26],
+  ["adv-card", "06-advanced-oop/src/com/ranan/practice/Card.java", 4, 14],
+  ["adv-silver", "06-advanced-oop/src/com/ranan/practice/SilverCard.java", 4, 20],
+  ["adv-gold", "06-advanced-oop/src/com/ranan/practice/GoldenCard.java", 4, 22],
+  ["adv-final", "07-more-advanced-oop/src/com/ranan/myfinal/FinalDemo.java", 3, 21],
+  ["adv-single-a", "07-more-advanced-oop/src/com/ranan/singleinstance/A.java", 3, 14],
+  ["adv-single-b", "07-more-advanced-oop/src/com/ranan/singleinstance/B.java", 3, 15],
+  ["adv-direction", "07-more-advanced-oop/src/com/ranan/enumdemo/Direction.java", 3, 8],
+  ["adv-enum-test", "07-more-advanced-oop/src/com/ranan/enumdemo/Test2.java", 8, 46],
+  ["adv-abstract-animal", "07-more-advanced-oop/src/com/ranan/abstractdemo2/Animal.java", 3, 5],
+  ["adv-abstract-dog", "07-more-advanced-oop/src/com/ranan/abstractdemo2/Dog.java", 3, 8]
 ]
 const generated = path.join(root, 'docs/.vitepress/theme/generated')
 const downloads = path.join(root, 'docs/public/sources')
@@ -60,10 +80,11 @@ for(const [id, relative, start, end] of entries) {
 }
 await fs.writeFile(path.join(root,'docs/public/notes/flow.md'),await fs.readFile(path.join(sourceRoot,'notes/02程序流程控制.md'),'utf8'))
 await fs.writeFile(path.join(root,'docs/public/notes/objects.md'),await fs.readFile(path.join(sourceRoot,'notes/03面向对象.md'),'utf8'))
+await fs.writeFile(path.join(root,'docs/public/notes/advanced-oop.md'),await fs.readFile(path.join(sourceRoot,'notes/04高级面向对象.md'),'utf8'))
 const original = await fs.readFile(path.join(sourceRoot,config.notesFile),'utf8')
 await fs.writeFile(path.join(root,'docs/public/source-notes.md'),original)
 await fs.writeFile(path.join(generated,'sources.json'),JSON.stringify(sources,null,2))
 await fs.writeFile(path.join(generated,'meta.json'),JSON.stringify({
-  sourceRoot:config.sourceRoot,note:config.notesFile,basicSourceCount:10,flowSourceCount:10,oopSourceCount:11,sourceCount:new Set(entries.map(e=>e[1])).size,syncedAt:new Date().toISOString()
+  sourceRoot:config.sourceRoot,note:config.notesFile,basicSourceCount:10,flowSourceCount:10,oopSourceCount:11,advancedSourceCount:20,sourceCount:new Set(entries.map(e=>e[1])).size,syncedAt:new Date().toISOString()
 },null,2))
 console.log('已只读同步 '+new Set(entries.map(e=>e[1])).size+' 个 Java 源文件和已整理章节的原笔记；原项目未修改。')
