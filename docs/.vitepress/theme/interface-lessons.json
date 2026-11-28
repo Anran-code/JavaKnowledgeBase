@@ -1,0 +1,37 @@
+[
+  {
+    "slug": "contract",
+    "title": "接口定义与常量",
+    "description": "interface、抽象方法和实现类的基本写法"
+  },
+  {
+    "slug": "implementation",
+    "title": "实现多个接口",
+    "description": "一个类怎样同时完成多套行为规范"
+  },
+  {
+    "slug": "polymorphism",
+    "title": "接口类型与多态",
+    "description": "左边写接口，右边创建实现类"
+  },
+  {
+    "slug": "strategies",
+    "title": "班级数据的两套方案",
+    "description": "同一套调用方式，切换统计规则"
+  },
+  {
+    "slug": "method-kinds",
+    "title": "默认、私有与静态方法",
+    "description": "接口内有方法体时怎样调用"
+  },
+  {
+    "slug": "conflicts",
+    "title": "多继承与同名冲突",
+    "description": "类优先规则和默认方法冲突处理"
+  },
+  {
+    "slug": "summary",
+    "title": "接口与抽象类怎么选",
+    "description": "把接口、多态与抽象类连起来"
+  }
+]

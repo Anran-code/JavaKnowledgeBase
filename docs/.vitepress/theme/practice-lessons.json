@@ -1,0 +1,27 @@
+[
+  {
+    "slug": "architecture",
+    "title": "智能家居的结构",
+    "description": "Switch、Device、四种设备与控制器"
+  },
+  {
+    "slug": "state",
+    "title": "状态与构造方法",
+    "description": "枚举、封装和设备初始状态"
+  },
+  {
+    "slug": "controller",
+    "title": "多态数组与单例控制器",
+    "description": "统一保存和控制不同设备"
+  },
+  {
+    "slug": "interaction",
+    "title": "显示、选择和输入校验",
+    "description": "从序号映射到数组下标"
+  },
+  {
+    "slug": "summary",
+    "title": "练习复盘与改进",
+    "description": "分清已实现的能力和未来可扩展点"
+  }
+]

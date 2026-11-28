@@ -203,3 +203,96 @@ outline: [2, 2]
 ### Dog.java · adv-abstract-dog
 
 <SourceCode id="adv-abstract-dog" />
+
+## 第五章：接口
+
+[进入本章](/interfaces/)
+
+### A.java · iface-a
+
+<SourceCode id="iface-a" />
+
+### B.java · iface-b
+
+<SourceCode id="iface-b" />
+
+### Test.java · iface-impl
+
+<SourceCode id="iface-impl" />
+
+### Test.java · iface-types
+
+<SourceCode id="iface-types" />
+
+### ClassDataInter.java · iface-contract
+
+<SourceCode id="iface-contract" />
+
+### ClassDataInterImplement1.java · iface-plan1
+
+<SourceCode id="iface-plan1" />
+
+### ClassDataInterImplement2.java · iface-plan2
+
+<SourceCode id="iface-plan2" />
+
+### Test.java · iface-data-test
+
+<SourceCode id="iface-data-test" />
+
+### A.java · iface-methods
+
+<SourceCode id="iface-methods" />
+
+### Test.java · iface-method-test
+
+<SourceCode id="iface-method-test" />
+
+### Test.java · iface-multi
+
+<SourceCode id="iface-multi" />
+
+### Test.java · iface-conflicts
+
+<SourceCode id="iface-conflicts" />
+
+
+## 第六章：面向对象与接口实践
+
+[进入本章](/oop-practice/)
+
+### Switch.java · home-switch
+
+<SourceCode id="home-switch" />
+
+### Status.java · home-status
+
+<SourceCode id="home-status" />
+
+### Device.java · home-device
+
+<SourceCode id="home-device" />
+
+### Lamp.java · home-lamp
+
+<SourceCode id="home-lamp" />
+
+### WashMachine.java · home-wash
+
+<SourceCode id="home-wash" />
+
+### Television.java · home-tv
+
+<SourceCode id="home-tv" />
+
+### AirCondition.java · home-air
+
+<SourceCode id="home-air" />
+
+### SmartHomeControl.java · home-controller
+
+<SourceCode id="home-controller" />
+
+### Test.java · home-test
+
+<SourceCode id="home-test" />

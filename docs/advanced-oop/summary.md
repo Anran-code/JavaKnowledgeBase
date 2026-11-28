@@ -6,7 +6,7 @@ prev:
   link: /advanced-oop/abstract
 next:
   text: 下一章：接口
-  link: /chapters/interfaces
+  link: /interfaces/
 ---
 <ReadingTools chapter="高级面向对象" chapterLink="/advanced-oop/" />
 
@@ -47,7 +47,7 @@ next:
 
 </details>
 
-[下一章：接口](/chapters/interfaces)会把“规定能力”从单一父类继承中进一步拆出来，继续联系多态。
+[下一章：接口](/interfaces/)会把“规定能力”从单一父类继承中进一步拆出来，继续联系多态。
 
 ---
 依据：`notes/04高级面向对象.md` 与 `06-advanced-oop`、`07-more-advanced-oop` 实际源码。[下载原笔记](/notes/advanced-oop.md){download} · [返回本章目录](/advanced-oop/)

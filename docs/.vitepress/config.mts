@@ -1,3 +1,5 @@
+import interfaceLessons from './theme/interface-lessons.json'
+import practiceLessons from './theme/practice-lessons.json'
 import advancedLessons from './theme/advanced-lessons.json'
 import oopLessons from './theme/oop-lessons.json'
 import flowLessons from './theme/flow-lessons.json'
@@ -18,6 +20,8 @@ export default defineConfig({
   logo:'/book.svg',siteTitle:'安染的 Java 手册',
   nav:[{text:'总目录',link:'/',activeMatch:'^/$'},{text:'源码索引',link:'/sources'},{text:'整理说明',link:'/about'}],
   sidebar:{
+   '/interfaces/':[{text:'返回总目录',link:'/'},{text:'面向对象分部',link:'/parts/oop'},{text:'第五章 · 接口',items:[{text:'本章导读',link:'/interfaces/'},...interfaceLessons.map(l=>({text:l.title,link:'/interfaces/'+l.slug}))]}],
+   '/oop-practice/':[{text:'返回总目录',link:'/'},{text:'面向对象分部',link:'/parts/oop'},{text:'第六章 · 面向对象与接口实践',items:[{text:'本章导读',link:'/oop-practice/'},...practiceLessons.map(l=>({text:l.title,link:'/oop-practice/'+l.slug}))]}],
    '/advanced-oop/':[{text:'返回总目录',link:'/'},{text:'面向对象分部',link:'/parts/oop'},{text:'第四章 · 高级面向对象',items:[{text:'本章导读',link:'/advanced-oop/'},...advancedLessons.map(l=>({text:l.title,link:'/advanced-oop/'+l.slug}))]}],
    '/oop/':[{text:'返回总目录',link:'/'},{text:'面向对象分部',link:'/parts/oop'},{text:'第三章 · 面向对象',items:[{text:'本章导读',link:'/oop/'},...oopLessons.map(l=>({text:l.title,link:'/oop/'+l.slug}))]}],
    '/flow/':[{text:'返回总目录',link:'/'},{text:'语言基础',link:'/parts/foundation'},{text:'第二章 · 程序流程控制',items:[{text:'本章导读',link:'/flow/'},...flowLessons.map(l=>({text:l.title,link:'/flow/'+l.slug}))]}],

@@ -60,7 +60,28 @@ const entries = [
   ["adv-direction", "07-more-advanced-oop/src/com/ranan/enumdemo/Direction.java", 3, 8],
   ["adv-enum-test", "07-more-advanced-oop/src/com/ranan/enumdemo/Test2.java", 8, 46],
   ["adv-abstract-animal", "07-more-advanced-oop/src/com/ranan/abstractdemo2/Animal.java", 3, 5],
-  ["adv-abstract-dog", "07-more-advanced-oop/src/com/ranan/abstractdemo2/Dog.java", 3, 8]
+  ["adv-abstract-dog", "07-more-advanced-oop/src/com/ranan/abstractdemo2/Dog.java", 3, 8],
+  ["iface-a", "08-interface/src/com/ranan/interface1/A.java", 4, 11],
+  ["iface-b", "08-interface/src/com/ranan/interface1/B.java", 3, 5],
+  ["iface-impl", "08-interface/src/com/ranan/interface1/Test.java", 12, 29],
+  ["iface-types", "08-interface/src/com/ranan/interface2/Test.java", 4, 21],
+  ["iface-contract", "08-interface/src/com/ranan/interface3/ClassDataInter.java", 4, 7],
+  ["iface-plan1", "08-interface/src/com/ranan/interface3/ClassDataInterImplement1.java", 3, 29],
+  ["iface-plan2", "08-interface/src/com/ranan/interface3/ClassDataInterImplement2.java", 3, 42],
+  ["iface-data-test", "08-interface/src/com/ranan/interface3/Test.java", 7, 32],
+  ["iface-methods", "08-interface/src/com/ranan/interface4/A.java", 3, 22],
+  ["iface-method-test", "08-interface/src/com/ranan/interface4/Test.java", 3, 15],
+  ["iface-multi", "08-interface/src/com/ranan/interface5/Test.java", 12, 43],
+  ["iface-conflicts", "08-interface/src/com/ranan/interface5/Test.java", 45, 98],
+  ["home-switch", "08-interface/src/com/ranan/practice/Switch.java", 3, 5],
+  ["home-status", "08-interface/src/com/ranan/practice/Status.java", 3, 6],
+  ["home-device", "08-interface/src/com/ranan/practice/Device.java", 3, 40],
+  ["home-lamp", "08-interface/src/com/ranan/practice/Lamp.java", 3, 14],
+  ["home-wash", "08-interface/src/com/ranan/practice/WashMachine.java", 3, 14],
+  ["home-tv", "08-interface/src/com/ranan/practice/Television.java", 3, 14],
+  ["home-air", "08-interface/src/com/ranan/practice/AirCondition.java", 3, 14],
+  ["home-controller", "08-interface/src/com/ranan/practice/SmartHomeControl.java", 5, 44],
+  ["home-test", "08-interface/src/com/ranan/practice/Test.java", 3, 32]
 ]
 const generated = path.join(root, 'docs/.vitepress/theme/generated')
 const downloads = path.join(root, 'docs/public/sources')
@@ -81,10 +102,12 @@ for(const [id, relative, start, end] of entries) {
 await fs.writeFile(path.join(root,'docs/public/notes/flow.md'),await fs.readFile(path.join(sourceRoot,'notes/02程序流程控制.md'),'utf8'))
 await fs.writeFile(path.join(root,'docs/public/notes/objects.md'),await fs.readFile(path.join(sourceRoot,'notes/03面向对象.md'),'utf8'))
 await fs.writeFile(path.join(root,'docs/public/notes/advanced-oop.md'),await fs.readFile(path.join(sourceRoot,'notes/04高级面向对象.md'),'utf8'))
+await fs.writeFile(path.join(root,'docs/public/notes/interfaces.md'),await fs.readFile(path.join(sourceRoot,'notes/05接口.md'),'utf8'))
+await fs.writeFile(path.join(root,'docs/public/notes/oop-practice.md'),await fs.readFile(path.join(sourceRoot,'notes/06面向对象与接口实践.md'),'utf8'))
 const original = await fs.readFile(path.join(sourceRoot,config.notesFile),'utf8')
 await fs.writeFile(path.join(root,'docs/public/source-notes.md'),original)
 await fs.writeFile(path.join(generated,'sources.json'),JSON.stringify(sources,null,2))
 await fs.writeFile(path.join(generated,'meta.json'),JSON.stringify({
-  sourceRoot:config.sourceRoot,note:config.notesFile,basicSourceCount:10,flowSourceCount:10,oopSourceCount:11,advancedSourceCount:20,sourceCount:new Set(entries.map(e=>e[1])).size,syncedAt:new Date().toISOString()
+  sourceRoot:config.sourceRoot,note:config.notesFile,basicSourceCount:10,flowSourceCount:10,oopSourceCount:11,advancedSourceCount:20,interfaceSourceCount:12,practiceSourceCount:9,sourceCount:new Set(entries.map(e=>e[1])).size,syncedAt:new Date().toISOString()
 },null,2))
 console.log('已只读同步 '+new Set(entries.map(e=>e[1])).size+' 个 Java 源文件和已整理章节的原笔记；原项目未修改。')

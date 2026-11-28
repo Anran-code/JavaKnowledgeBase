@@ -68,8 +68,8 @@
         "modules": [
           "08-interface"
         ],
-        "link": "/chapters/interfaces",
-        "ready": false
+        "link": "/interfaces/",
+        "ready": true
       },
       {
         "slug": "oop-practice",
@@ -79,8 +79,8 @@
         "modules": [
           "08-interface"
         ],
-        "link": "/chapters/oop-practice",
-        "ready": false
+        "link": "/oop-practice/",
+        "ready": true
       },
       {
         "slug": "inner-classes",
