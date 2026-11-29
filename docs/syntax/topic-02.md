@@ -8,7 +8,7 @@ next:
   text: StringBuilder
   link: /syntax/topic-03
 ---
-<ReadingTools chapter="语法与 ASCII" chapterLink="/syntax/" />
+<ReadingTools chapter="语法与常用 API" chapterLink="/syntax/" />
 
 # ASCII 码速查
 

@@ -384,7 +384,7 @@
     ]
   },
   "syntax": {
-    "title": "语法与 ASCII",
+    "title": "语法与常用 API",
     "partTitle": "语法速查",
     "partLink": "/parts/reference",
     "note": "语法.md",
@@ -403,7 +403,17 @@
       {
         "slug": "topic-03",
         "title": "StringBuilder",
-        "description": "可变字符序列与常用操作"
+        "description": "可变字符序列与高频拼接练习"
+      },
+      {
+        "slug": "topic-04",
+        "title": "日期时间与格式转换",
+        "description": "Date、LocalDateTime、格式化与字符串解析"
+      },
+      {
+        "slug": "topic-05",
+        "title": "BigDecimal 精确计算",
+        "description": "十进制运算、除法精度与舍入"
       }
     ]
   },

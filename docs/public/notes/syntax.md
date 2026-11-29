@@ -261,3 +261,56 @@ String result = new StringBuilder()
 ```
 
 简单总结：固定不变的文本使用 `String`；需要反复拼接或修改文本时使用 `StringBuilder`。
+
+`17-net/src/com/ranan/demo8api/Test2.java` 还演示了循环中反复 `append("abc")`，最后用 `toString()` 得到普通字符串。大量拼接时比在循环里反复写 `s += "abc"` 更合适；但不要为了几次简单拼接都刻意改用 `StringBuilder`。
+
+## 4.日期时间 API 与字符串转换：
+
+`17-net/src/com/ranan/demo8api/Test1.java` 对比了旧的 `Date` / `SimpleDateFormat` 与 `java.time` 中的 `LocalDateTime` / `DateTimeFormatter`：
+
+```java
+Date date = new Date();                         // 旧 API：当前时间
+LocalDateTime now = LocalDateTime.now();       // 日期与时间，不含时区
+System.out.println(now.getMinute());           // 分钟
+System.out.println(now.getDayOfYear());        // 一年中的第几天
+
+DateTimeFormatter formatter =
+        DateTimeFormatter.ofPattern("yyyy年MM月dd日 HH:mm:ss EEE a");
+String text = now.format(formatter);            // 日期时间 -> String
+```
+
+| 方法 | 作用 |
+| --- | --- |
+| `LocalDateTime.now()` | 获取当前本地日期与时间。 |
+| `getMinute()`、`getDayOfYear()` | 读取指定时间字段。 |
+| `DateTimeFormatter.ofPattern(...)` | 指定格式规则。 |
+| `format(formatter)` | 把日期时间格式化为字符串。 |
+| `LocalDateTime.parse(text, formatter)` | 按指定格式把字符串解析成日期时间。 |
+
+期末测试第三题的时间是 `2023-07-22 11:11:12`，日期和时间之间是**空格**，需要显式提供匹配的格式：
+
+```java
+String timeText = "2023-07-22 11:11:12";
+DateTimeFormatter formatter =
+        DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm:ss");
+LocalDateTime selectedAt = LocalDateTime.parse(timeText, formatter);
+```
+
+`MM` 表示月份，`mm` 表示分钟，`HH` 表示 24 小时制；格式或日期本身不合法时会抛出 `DateTimeParseException`。`LocalDateTime` 不带时区，适合本题记录的本地选择时间；它与旧的 `Date` 不是同一种类型。
+
+## 5.BigDecimal：精确十进制计算：
+
+`17-net/src/com/ranan/demo8api/Test3.java` 用 `0.1 + 0.2` 展示 `double` 的二进制浮点表示可能产生精度误差。需要按十进制规则计算金额等数值时，可以使用 `BigDecimal`：
+
+```java
+BigDecimal a = BigDecimal.valueOf(0.1);
+BigDecimal b = BigDecimal.valueOf(0.2);
+BigDecimal sum = a.add(b); // 0.3
+
+BigDecimal quotient = BigDecimal.valueOf(0.1)
+        .divide(BigDecimal.valueOf(0.3), 2, RoundingMode.HALF_UP); // 0.33
+```
+
+常用方法：`add()` 加、`subtract()` 减、`multiply()` 乘、`divide()` 除；这些方法返回新的 `BigDecimal`，不会修改原对象。`divide(除数, 2, RoundingMode.HALF_UP)` 中的 `2` 表示**保留小数点后两位**，不是“取整”；遇到不能精确表示的除法，应指定精度和舍入规则。
+
+从字符串构造 `new BigDecimal("0.1")` 或使用 `BigDecimal.valueOf(0.1)`，不要直接写 `new BigDecimal(0.1)` 来期待精确的十进制 `0.1`。源码最后调用 `doubleValue()` 是为了转回 `double` 演示输出；若后续仍要求精确计算，应继续保留 `BigDecimal`。

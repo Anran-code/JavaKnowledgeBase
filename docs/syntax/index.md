@@ -1,5 +1,5 @@
 ---
-title: 速查 · 语法与 ASCII
+title: 速查 · 语法与常用 API
 description: 随时查阅的小知识，与容易混淆的规则。
 aside: false
 prev:
@@ -9,9 +9,9 @@ next:
   text: 读取字符与数字
   link: /syntax/topic-01
 ---
-<div class="catalog-breadcrumb"><a href="/">总目录</a><span>/</span><a href="/parts/reference">语法速查</a><span>/ 语法与 ASCII</span></div>
+<div class="catalog-breadcrumb"><a href="/">总目录</a><span>/</span><a href="/parts/reference">语法速查</a><span>/ 语法与常用 API</span></div>
 
-# 语法与 ASCII
+# 语法与常用 API
 
 <ExtendedContents chapter="syntax" />
 

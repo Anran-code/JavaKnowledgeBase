@@ -8,7 +8,7 @@ next:
   text: ASCII 码速查
   link: /syntax/topic-02
 ---
-<ReadingTools chapter="语法与 ASCII" chapterLink="/syntax/" />
+<ReadingTools chapter="语法与常用 API" chapterLink="/syntax/" />
 
 # 读取字符与数字
 

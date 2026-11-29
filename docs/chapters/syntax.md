@@ -1,7 +1,7 @@
 ---
-title: 语法与 ASCII
+title: 语法与常用 API
 ---
 
-# 语法与 ASCII
+# 语法与常用 API
 
-本章已整理为逐节阅读的页面：[进入语法与 ASCII](/syntax/)。
+本章已整理为逐节阅读的页面：[进入语法与常用 API](/syntax/)。

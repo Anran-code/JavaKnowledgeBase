@@ -314,9 +314,11 @@
       {
         "slug": "syntax",
         "number": "速查",
-        "title": "语法与 ASCII",
+        "title": "语法与常用 API",
         "note": "语法.md",
-        "modules": [],
+        "modules": [
+          "17-net/demo8api"
+        ],
         "link": "/syntax/",
         "ready": true
       },

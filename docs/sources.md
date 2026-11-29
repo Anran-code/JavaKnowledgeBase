@@ -764,7 +764,7 @@ outline: [2, 2]
 <SourceCode id="chat-04" />
 
 
-## 语法与 ASCII
+## 语法与常用 API
 
 [进入本章](/syntax/)
 
@@ -779,6 +779,18 @@ outline: [2, 2]
 ### VerificationCode.java · syntax-03
 
 <SourceCode id="syntax-03" />
+
+### Test2.java · syntax-builder-api
+
+<SourceCode id="syntax-builder-api" />
+
+### Test1.java · syntax-time-api
+
+<SourceCode id="syntax-time-api" />
+
+### Test3.java · syntax-decimal-api
+
+<SourceCode id="syntax-decimal-api" />
 
 
 ## 类、包与模块导入

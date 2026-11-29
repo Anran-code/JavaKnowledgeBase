@@ -182,6 +182,9 @@ const entries = [
   ['syntax-01','03-flow-control/src/com/ranan/obj/practice/VerificationCode.java',1,35],
   ['syntax-02','02-basic/src/com/ranan/obj/basic/Basic.java',1,34],
   ['syntax-03','03-flow-control/src/com/ranan/obj/practice/VerificationCode.java',1,35],
+  ['syntax-builder-api','17-net/src/com/ranan/demo8api/Test2.java',1,24],
+  ['syntax-time-api','17-net/src/com/ranan/demo8api/Test1.java',1,33],
+  ['syntax-decimal-api','17-net/src/com/ranan/demo8api/Test3.java',1,34],
 ]
 const generated = path.join(root, 'docs/.vitepress/theme/generated')
 const downloads = path.join(root, 'docs/public/sources')

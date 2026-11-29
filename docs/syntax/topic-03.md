@@ -1,14 +1,14 @@
 ---
 title: StringBuilder
-description: 可变字符序列与常用操作
+description: 可变字符序列与高频拼接练习
 prev:
   text: ASCII 码速查
   link: /syntax/topic-02
 next:
-  text: 类、包与模块导入
-  link: /imports/
+  text: 日期时间与格式转换
+  link: /syntax/topic-04
 ---
-<ReadingTools chapter="语法与 ASCII" chapterLink="/syntax/" />
+<ReadingTools chapter="语法与常用 API" chapterLink="/syntax/" />
 
 # StringBuilder
 
@@ -102,9 +102,13 @@ String result = new StringBuilder()
 
 简单总结：固定不变的文本使用 `String`；需要反复拼接或修改文本时使用 `StringBuilder`。
 
+`17-net/src/com/ranan/demo8api/Test2.java` 还演示了循环中反复 `append("abc")`，最后用 `toString()` 得到普通字符串。大量拼接时比在循环里反复写 `s += "abc"` 更合适；但不要为了几次简单拼接都刻意改用 `StringBuilder`。
+
 ### 对照自己的源码
 
 <SourceCode id="syntax-03" />
+
+<SourceCode id="syntax-builder-api" />
 
 ---
 依据：`notes/语法.md` 与对应练习源码。[下载原笔记](/notes/syntax.md){download} · [返回本章目录](/syntax/)
