@@ -302,6 +302,17 @@
         ],
         "link": "/chat/",
         "ready": true
+      },
+      {
+        "slug": "final-exam",
+        "number": "期末",
+        "title": "期末测试与算法复盘",
+        "note": "19期末测试.md",
+        "modules": [
+          "19-final-exam"
+        ],
+        "link": "/final-exam/",
+        "ready": true
       }
     ]
   },

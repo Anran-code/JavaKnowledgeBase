@@ -179,6 +179,13 @@ const entries = [
   ['chat-02','anran-network-server-sys/src/com/ranan/ServerReaderThread.java',1,35],
   ['chat-03','anran-network-server-sys/src/com/ranan/PrivateHistoryStore.java',1,35],
   ['chat-04','anran-network-chat-sys/src/com/ranan/gui/ClientChatFrame.java',1,35],
+  ['exam-01','19-final-exam/src/com/ranan/question1/Question1.java',1,59],
+  ['exam-02','19-final-exam/src/com/ranan/question2/Question2.java',1,68],
+  ['exam-03','19-final-exam/src/com/ranan/question3/Question3.java',1,31],
+  ['exam-03-student','19-final-exam/src/com/ranan/question3/Student.java',1,29],
+  ['exam-03-service','19-final-exam/src/com/ranan/question3/Service.java',1,81],
+  ['exam-04','19-final-exam/src/com/ranan/question4/Question4.java',1,57],
+  ['exam-04-liquid','19-final-exam/src/com/ranan/question4/Liquid.java',1,35],
   ['syntax-01','03-flow-control/src/com/ranan/obj/practice/VerificationCode.java',1,35],
   ['syntax-02','02-basic/src/com/ranan/obj/basic/Basic.java',1,34],
   ['syntax-03','03-flow-control/src/com/ranan/obj/practice/VerificationCode.java',1,35],
@@ -223,6 +230,7 @@ await fs.writeFile(path.join(root,'docs/public/notes/reflection.md'),await fs.re
 await fs.writeFile(path.join(root,'docs/public/notes/employee.md'),await fs.readFile(path.join(sourceRoot,'notes/实战01-人事系统.md'),'utf8'))
 await fs.writeFile(path.join(root,'docs/public/notes/library.md'),await fs.readFile(path.join(sourceRoot,'notes/实战02-图书管理系统.md'),'utf8'))
 await fs.writeFile(path.join(root,'docs/public/notes/chat.md'),await fs.readFile(path.join(sourceRoot,'notes/实战03-网络聊天室.md'),'utf8'))
+await fs.writeFile(path.join(root,'docs/public/notes/final-exam.md'),await fs.readFile(path.join(sourceRoot,'notes/19期末测试.md'),'utf8'))
 await fs.writeFile(path.join(root,'docs/public/notes/syntax.md'),await fs.readFile(path.join(sourceRoot,'notes/语法.md'),'utf8'))
 await fs.writeFile(path.join(root,'docs/public/notes/imports.md'),await fs.readFile(path.join(sourceRoot,'notes/导入.md'),'utf8'))
 const original = await fs.readFile(path.join(sourceRoot,config.notesFile),'utf8')

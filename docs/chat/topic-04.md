@@ -5,8 +5,8 @@ prev:
   text: 未读提示与最近历史
   link: /chat/topic-03
 next:
-  text: 语法与 ASCII
-  link: /syntax/
+  text: 期末测试与算法复盘
+  link: /final-exam/
 ---
 <ReadingTools chapter="网络聊天室" chapterLink="/chat/" />
 

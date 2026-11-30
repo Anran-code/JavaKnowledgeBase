@@ -383,6 +383,19 @@
       }
     ]
   },
+  "final-exam": {
+    "title": "期末测试与算法复盘",
+    "partTitle": "项目实战",
+    "partLink": "/parts/projects",
+    "note": "19期末测试.md",
+    "intro": "# 期末测试与算法复盘\n\n对应 `19-final-exam`。四道题串联集合、迭代器、字符串解析、Stream 与贪心算法，并记录作答后的评分和改进。",
+    "lessons": [
+      {"slug": "topic-01", "title": "双色球：集合与判奖边界", "description": "红蓝球分区、首次失误与修正"},
+      {"slug": "topic-02", "title": "囚犯淘汰：顺序与迭代器", "description": "奇数位置删除、原始位置与数学规律"},
+      {"slug": "topic-03", "title": "景点统计：解析与 Map", "description": "日期转换、计数、最大值和 noneMatch"},
+      {"slug": "topic-04", "title": "液体背包：贪心与分支限界", "description": "分数背包、0/1 背包和剪枝实例"}
+    ]
+  },
   "syntax": {
     "title": "语法与常用 API",
     "partTitle": "语法速查",

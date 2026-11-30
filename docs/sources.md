@@ -764,6 +764,25 @@ outline: [2, 2]
 <SourceCode id="chat-04" />
 
 
+## 期末测试与算法复盘
+
+[进入本章](/final-exam/)
+
+### 第一题 · 双色球
+<SourceCode id="exam-01" />
+
+### 第二题 · 囚犯淘汰
+<SourceCode id="exam-02" />
+
+### 第三题 · 景点统计
+<SourceCode id="exam-03" />
+<SourceCode id="exam-03-student" />
+<SourceCode id="exam-03-service" />
+
+### 第四题 · 分数背包
+<SourceCode id="exam-04" />
+<SourceCode id="exam-04-liquid" />
+
 ## 语法与常用 API
 
 [进入本章](/syntax/)
